@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --bs-primary: #8C19FF;
+    --bs-secondary: #CDCDCD;
+    --bs-tertiary: #29232E;
+    /*--bs-primary: #6905cf;*/
+}
+html,body{
+    margin: 0;
+    padding: 0;
+    height:100vh;
+    font-family: 'Montserrat', sans-serif;
+    color:white;
+}
+body{
+    background: linear-gradient(180deg, #000000 0%, #18181B 50%,#2C1043 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.display-2{
+    font-weight: 600;
+    font-size: 4rem;
+}
+.display-3{
+    font-weight: 500;
+    font-size: xxx-large;
+}
+.display-6{
+    font-weight: 300;
+    font-size: x-large;
+}
+.text-primary{
+    color: var(--bs-primary)!important;
+}
+.border-primary{
+    border-color: var(--bs-primary)!important;
+}
+.text-secondary{
+    color: #CDCDCD!important;
+}
+.btn{
+    font-size: small!important;
+}
+.btn-primary{
+    background: var(--bs-primary)!important;
+    border-color: var(--bs-primary)!important;
+    box-shadow: none!important;
+}
+.bg-primary{
+    background: var(--bs-primary)!important;
+}
+.btn-primary:hover, .btn-primary:focus{
+    background: #6905cf!important;
+    border: 1px solid #6905cf!important;
+    box-shadow: none!important;
+}
+.form-control{
+    background: var(--bs-tertiary)!important;
+    border: none!important;
+    color: white!important;
+    padding: 10px 16px!important;
+}
+
+.form-control::placeholder {
+    color: white;
+    opacity: 0.7; /* optional: adjust opacity for lighter placeholder look */
+}
+.form-control:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 1px var(--bs-primary);
+}
+/* Customize invalid (error) border */
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+    border-color: darkred;
+    box-shadow: none;
+}
+
+/* When invalid and focused */
+.was-validated .form-control:invalid:focus,
+.form-control.is-invalid:focus {
+    border-color: #ff6b6b;
+    box-shadow: 0 0 0 1px darkred;
+}
+
+/* Customize valid border */
+.was-validated .form-control:valid,
+.form-control.is-valid {
+    border-color: var(--bs-primary);
+    box-shadow: none;
+}
+
+/* When valid and focused */
+.was-validated .form-control:valid:focus,
+.form-control.is-valid:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 1px var(--bs-primary);
+}
+.fs-6{
+    font-size: 14px !important;
+}
+.fullscreen {
+    height: calc(100% - 64px);
+}
+.nav-link{
+    color: #ffffff!important;
+}
+.nav-link:hover{
+    text-decoration: underline;
+    text-decoration-color: var(--bs-primary)!important;
+    text-underline-offset: 5px!important;
+}
+.nav-link.active{
+    text-decoration: underline;
+    text-decoration-color: var(--bs-primary)!important;
+    text-underline-offset: 5px!important;
+}
+.btn-secondary{
+    border: 1px solid var(--bs-primary)!important;
+    background: transparent!important;
+}
+.btn-secondary:hover, .btn-secondary:focus{
+    border: 1px solid #6905cf!important;
+    box-shadow: none!important;
+}
+
+.github-icon{
+    width: 27px;
+    height: 27px;
+}
+.icon{
+    stroke:#ffffff!important;
+    width: 24px;
+    height: 24px;
+}
+.github-icon:hover{
+   fill: #6905cf!important;
+}
+.icon:hover{
+    stroke:#6905cf!important;
+}
+.scrollToTopBtn{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: none;
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active {
+    outline: none;
+    box-shadow: 0 0 0 1px var(--bs-secondary)!important;
+    border: none;
+}
+.vr{
+    background-color: white!important;
+    color: unset !important;
+    opacity: 1 !important;
+}
+@media (max-width: 992px) {
+    .icon{
+        width: 20px;
+        height: 20px;
+    }
+    .github-icon{
+        width: 23px;
+        height: 23px;
+    }
+    .border-2{
+        border-width: 0!important;
+    }
+}

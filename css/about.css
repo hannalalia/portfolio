@@ -1,0 +1,138 @@
+#about-me {
+    background-image: url("../images/laptop.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    -webkit-mask-image: -webkit-linear-gradient(to bottom, rgba(0, 0, 0, 1) 80%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0) 100%);
+}
+ul li::marker {
+    color: var(--bs-primary);
+}
+.btn-close:focus{
+    outline: none;
+    box-shadow: none;
+}
+.timeline-container{
+    position: relative;
+    width: 1000px;
+}
+/*.timeline-container:nth-child(even){*/
+/*    right: -20%;*/
+/*}*/
+/*.timeline-container:nth-child(odd){*/
+/*    left: 0;*/
+/*}*/
+.timeline{
+    position: relative;
+    width: 100%;
+}
+
+.timeline-content::after{
+    content: "";
+    position: absolute;
+    height: calc(100% - 50px);
+    top: 45px;
+    width: 2px;
+    background-color: white;
+    border-radius: 10px;
+}
+.timeline-item{
+    display: inline;
+    width: 100%;
+}
+.timeline-content, .timeline-duration{
+    margin:auto 25px;
+}
+
+.timeline-content:nth-child(even)::before{
+    content: "";
+    height: 15px;
+    width: 15px;
+    border-radius: 100%;
+    background-color: var(--bs-primary);
+    position: absolute;
+    top: 5px;
+    left: -7px;
+}
+.timeline-content{
+    position: relative;
+    right:-20%;
+}
+.timeline-duration{
+    position: absolute;
+    left:0;
+}
+@media (max-width: 992px) {
+    #about-me {
+        background-position: top right;
+        /*background-size: contain;*/
+        -webkit-mask-image: -webkit-linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+        mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 100%);
+        z-index: 2;
+    }
+    #about-me .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5); /* semi-transparent black */
+        z-index: 1;
+    }
+    #about-me .content {
+        width: 100%!important;
+        height: 100%!important;
+        position: relative; /* so z-index works */
+        z-index: 2; /* Above overlay */
+    }
+    .timeline-container{
+        width: 100%;
+    }
+    .timeline-content::after, .timeline-content:nth-child(even)::before{
+        display: none;
+    }
+    .timeline{
+        position: relative;
+        width: 100%;
+    }
+    .timeline-item::before{
+        content: "";
+        display: block;
+        position: absolute;
+        height: calc(100% - 50px);
+        top: 45px;
+        width: 2px;
+        background-color: white;
+        border-radius: 10px;
+    }
+    .timeline-item::after{
+        content: "";
+        height: 15px;
+        width: 15px;
+        border-radius: 100%;
+        background-color: var(--bs-primary);
+        position: absolute;
+        top: 5px;
+        left: -7px;
+    }
+
+    .timeline-item{
+        display: inline;
+        position: relative;
+        width: 100%;
+
+    }
+
+    .timeline-content{
+        position: relative;
+        right: auto;
+    }
+    .timeline-duration{
+        position: relative;
+        left:0;
+    }
+
+
+}

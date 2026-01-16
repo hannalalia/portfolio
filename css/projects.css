@@ -1,0 +1,37 @@
+:root {
+    --bs-primary: #8C19FF;
+    --bs-secondary: #CDCDCD;
+    --bs-tertiary: #29232E;
+}
+.input-group-text{
+    background: var(--bs-tertiary)!important;
+    border: none!important;
+    color: white!important;
+    padding: 10px 16px!important;
+    user-select: none;
+}
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+
+.scroll-container {
+    max-width: 740px;
+}
+
+.selected{
+    background: #6905cf!important;
+    color: #fdfdfd;
+}
+@media (max-width: 992px) {
+    .scroll-container {
+        overflow-x: auto;
+        white-space: nowrap;
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;     /* Firefox */
+    }
+    .scroll-container::-webkit-scrollbar {
+        display: none;  /* Chrome, Safari, Opera */
+    }
+}
